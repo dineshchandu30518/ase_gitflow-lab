@@ -1,0 +1,28 @@
+{
+  "name": "gitflow-lab",
+  "version": "1.0.0",
+  "description": "\"# Gitflow Lab Project\"",
+  "main": "index.js",
+"scripts": {
+    "test": "jest",
+    "lint": "eslint ."
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dineshchandu30518/ase_gitflow-lab.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/dineshchandu30518/ase_gitflow-lab/issues"
+  },
+  "homepage": "https://github.com/dineshchandu30518/ase_gitflow-lab#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.9.1",
+    "globals": "^17.11.0",
+    "jest": "^30.4.2"
+  }
+}
